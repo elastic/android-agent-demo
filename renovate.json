@@ -3,6 +3,9 @@
   "extends": [
     "local>elastic/renovate-config"
   ],
+  "addLabels": [
+    "oblt-aw/ai/merge-ready"
+  ],
   "packageRules": [
     {
       "matchPackageNames": [
@@ -10,6 +13,13 @@
       ],
       "ignoreUnstable": false,
       "groupName": "elastic-agent"
+    },
+    {
+      "description": "Distributed oblt-aw client triggers — pins owned by distribute-client-workflow",
+      "enabled": false,
+      "matchFileNames": [
+        ".github/workflows/trigger-*-aw-*.yml"
+      ]
     }
   ]
 }

@@ -9,6 +9,7 @@ plugins {
 android {
     namespace = "co.elastic.otel.android.demo"
     compileSdk = 37
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "co.elastic.otel.android.demo"
